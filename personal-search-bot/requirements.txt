@@ -1,0 +1,35 @@
+# Core
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-dotenv==1.0.1
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# AI / Embeddings
+anthropic==0.40.0
+sentence-transformers==3.3.1
+chromadb==0.5.23
+
+# File parsing
+pdfplumber==0.11.4
+python-docx==1.1.2
+openpyxl==3.1.5
+python-pptx==1.0.2
+Pillow==11.0.0
+
+# File watching
+watchdog==6.0.0
+
+# OneDrive / Microsoft Graph
+msal==1.31.1
+requests==2.32.3
+
+# OCR
+azure-cognitiveservices-vision-computervision==0.9.0
+msrest==0.7.1
+
+# Utilities
+pathlib2==2.3.7.post1
+tiktoken==0.8.0
+aiofiles==24.1.0
+httpx==0.28.1
